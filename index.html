@@ -6,6 +6,7 @@
   <meta name="description" content="TXIRBIL Mecanizados: taller de precisión en Bizkaia. Fabricamos piezas a plano para los sectores eólico, ferroviario y aeronáutico.">
   <title>TXIRBIL | Mecanizado de precisión en Bizkaia</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 </head>
 <body class="min-h-screen bg-[#f2f1ec] text-slate-900">
   <header class="bg-[#111b24] text-white">
@@ -86,6 +87,16 @@
       </div>
     </section>
 
+    <section id="nuestras-maquinas" class="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-16">
+      <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-700">El parque de máquinas</p>
+      <h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Nuestras máquinas</h2>
+      <p class="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
+        Máquinas para trabajar las piezas del taller, desde el torneado hasta el rectificado.
+      </p>
+      <p id="estado-maquinas" class="mt-6 text-sm text-slate-600" role="status">Cargando las máquinas...</p>
+      <div id="lista-maquinas" class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+    </section>
+
     <section id="sectores" class="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-16">
       <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-700">Dónde trabajan nuestras piezas</p>
       <div class="mt-5 grid gap-3 sm:grid-cols-3">
@@ -108,5 +119,6 @@
   <footer class="bg-[#111b24] px-5 py-6 text-center text-xs text-slate-400 sm:px-8">
     TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
   </footer>
+  <script src="js/maquinas.js"></script>
 </body>
 </html>

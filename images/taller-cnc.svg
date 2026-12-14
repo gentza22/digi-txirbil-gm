@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Ilustración de un taller de mecanizado CNC</title>
+  <desc id="descripcion">Un torno CNC moderno ocupa el centro de un taller industrial, con luz cálida y virutas metálicas.</desc>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#263844"/>
+      <stop offset="1" stop-color="#101a22"/>
+    </linearGradient>
+    <linearGradient id="maquina" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#d5d9d4"/>
+      <stop offset="0.55" stop-color="#89969a"/>
+      <stop offset="1" stop-color="#53636b"/>
+    </linearGradient>
+    <linearGradient id="puerta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#96c4c6" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#233b46" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#46545a"/>
+      <stop offset="1" stop-color="#202b31"/>
+    </linearGradient>
+    <filter id="brillo">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#fondo)"/>
+  <path d="M0 0h1200v155H0z" fill="#192832"/>
+  <path d="M0 125h1200" stroke="#718188" stroke-width="4" opacity=".45"/>
+  <path d="M65 70h325M445 70h325M825 70h310" stroke="#809198" stroke-width="6" opacity=".3"/>
+  <rect x="126" y="100" width="130" height="9" rx="4" fill="#ffb83f" opacity=".8" filter="url(#brillo)"/>
+  <rect x="126" y="100" width="130" height="9" rx="4" fill="#ffbd50"/>
+
+  <g opacity=".6" stroke="#9eaaab" stroke-width="5">
+    <path d="M90 150v370M1110 150v370"/>
+    <path d="M0 225h1200M0 330h1200"/>
+  </g>
+  <g fill="#bfccca" opacity=".68">
+    <rect x="42" y="177" width="67" height="34" rx="4"/>
+    <rect x="1092" y="278" width="68" height="34" rx="4"/>
+    <rect x="806" y="178" width="84" height="36" rx="4"/>
+  </g>
+  <g fill="#ffbd50" opacity=".8">
+    <rect x="52" y="187" width="44" height="5" rx="2"/>
+    <rect x="1102" y="288" width="44" height="5" rx="2"/>
+    <rect x="817" y="189" width="59" height="5" rx="2"/>
+  </g>
+
+  <path d="M0 553 1200 490v410H0z" fill="url(#suelo)"/>
+  <path d="m0 641 1200-76M0 768l1200-76M220 900l253-354M715 900l160-382" fill="none" stroke="#9ba5a2" stroke-width="3" opacity=".22"/>
+  <path d="m0 817 1200-80" stroke="#e6a739" stroke-width="5" opacity=".55"/>
+
+  <g transform="translate(170 182)">
+    <path d="m72 98 676-35 93 86v414l-50 56H51l-35-43V159z" fill="#0b1318" opacity=".42"/>
+    <path d="m55 60 678-26 77 63v421l-42 48H49l-33-36V112z" fill="url(#maquina)" stroke="#d3d8d2" stroke-width="8"/>
+    <path d="m68 91 405-16v340H66z" fill="#303e44" stroke="#7f8e90" stroke-width="8"/>
+    <path d="m89 114 360-14v286H89z" fill="url(#puerta)" stroke="#b4c3bf" stroke-width="5"/>
+    <path d="m115 131 166-8v246l-166 3z" fill="#9fc5c3" opacity=".27"/>
+    <path d="m291 124 130-5v242l-130 6z" fill="#0e1b21" opacity=".63"/>
+    <path d="M106 353h326" stroke="#d4dfd9" stroke-width="8" opacity=".62"/>
+    <path d="m146 326 40-94 22 17-28 77M209 326l37-79 22 19-25 62" fill="none" stroke="#e6edf0" stroke-width="10" stroke-linecap="round"/>
+    <path d="m202 303 92-10 45 12-61 16-75-5z" fill="#c6d0cc"/>
+    <path d="m200 291 38-41 16 6-24 39" fill="#e1a64d"/>
+    <path d="m269 303 36-49 14 7-25 48" fill="#e1a64d"/>
+    <path d="m218 320 88-7M222 331l69-3" stroke="#ffbf52" stroke-width="4" opacity=".8"/>
+    <path d="m245 327-27 21m38-18-15 26m56-27 14 19m-31-13 3 27" stroke="#ffd277" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="259" cy="301" r="13" fill="#dbe1dc" stroke="#46555b" stroke-width="5"/>
+    <path d="M496 82h220v455H496z" fill="#c4cbc6" stroke="#e0e3de" stroke-width="6"/>
+    <path d="M519 108h174v211H519z" fill="#24353d" stroke="#718187" stroke-width="6"/>
+    <path d="M538 127h136v168H538z" fill="#8db7b7"/>
+    <path d="M538 127h70v168h-70z" fill="#b9d1c9" opacity=".34"/>
+    <circle cx="606" cy="360" r="19" fill="#26353b"/>
+    <circle cx="606" cy="360" r="8" fill="#e5aa49"/>
+    <rect x="530" y="397" width="143" height="9" rx="4" fill="#778589"/>
+    <rect x="530" y="418" width="143" height="9" rx="4" fill="#778589"/>
+    <path d="M543 464h27m18 0h27m18 0h27m-117 21h27m18 0h27m18 0h27" stroke="#4c5d63" stroke-width="7" stroke-linecap="round"/>
+    <path d="M729 78h28v445h-28z" fill="#e0e4dd"/>
+    <path d="M47 529h698l-42 47H52z" fill="#4a595f"/>
+    <path d="M70 576h644l-25 34H91z" fill="#27353b"/>
+    <path d="M90 607v56m560-56v56" stroke="#151f24" stroke-width="18"/>
+    <path d="M105 663h545" stroke="#909b98" stroke-width="8"/>
+    <path d="M767 160v76" stroke="#efb34d" stroke-width="8"/>
+    <circle cx="781" cy="147" r="10" fill="#d96c4d"/>
+    <circle cx="781" cy="179" r="10" fill="#e9b64d"/>
+    <circle cx="781" cy="211" r="10" fill="#67a77c"/>
+  </g>
+
+  <g fill="none" stroke="#d8a34c" stroke-linecap="round" opacity=".85">
+    <path d="m435 614 28 20-25 15 37 22" stroke-width="5"/>
+    <path d="m512 632 19 14-16 19 25 14" stroke-width="4"/>
+    <path d="m366 652 18 13-16 17 20 12" stroke-width="4"/>
+    <path d="m906 636 26 17-22 16 32 19" stroke-width="5"/>
+    <path d="m1007 659 18 13-14 16 22 13" stroke-width="4"/>
+  </g>
+  <g fill="#ffbf52">
+    <circle cx="475" cy="660" r="4"/>
+    <circle cx="545" cy="662" r="3"/>
+    <circle cx="928" cy="675" r="4"/>
+    <circle cx="1040" cy="697" r="3"/>
+  </g>
+</svg>

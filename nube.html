@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>La nube | TXIRBIL</title>
+  <meta name="description" content="La nube explicada con ejemplos del taller TXIRBIL, sus servicios, ventajas e inconvenientes.">
+  <title>La nube en TXIRBIL</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 </head>
 <body class="min-h-screen bg-[#f2f1ec] text-slate-900">
@@ -23,9 +24,212 @@
       </nav>
     </div>
   </header>
-  <main class="mx-auto max-w-7xl px-5 py-14 sm:px-8">
-    <h1 class="text-4xl font-black tracking-tight sm:text-5xl">La nube</h1>
+
+  <main class="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16">
+    <div class="max-w-3xl">
+      <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-700">TXIRBIL · Taller conectado</p>
+      <h1 class="mt-3 text-4xl font-black tracking-tight sm:text-6xl">La nube en TXIRBIL</h1>
+      <p class="mt-5 text-lg leading-relaxed text-slate-600">
+        ¿Qué significa guardar información «en la nube»? Aquí lo vemos con ejemplos del taller.
+      </p>
+    </div>
+
+    <section id="que-es-la-nube" class="mt-10 bg-white p-6 shadow-sm sm:p-9">
+      <div class="flex items-center gap-4">
+        <span class="grid h-11 w-11 shrink-0 place-items-center bg-amber-100 font-black text-amber-800">01</span>
+        <h2 class="text-2xl font-black sm:text-3xl">¿Qué es la nube?</h2>
+      </div>
+      <p class="mt-6 max-w-4xl text-base leading-relaxed text-slate-600 sm:text-lg">
+        La nube es una forma de usar ordenadores y programas que están en centros de datos de un proveedor,
+        conectándonos por Internet. Por ejemplo, el parte digital se puede rellenar desde una tablet y guardar
+        en un servicio online, en vez de dejarlo solo en un ordenador del taller. La nube no es magia:
+        los datos siguen estando en ordenadores físicos, aunque estén en otro lugar.
+      </p>
+      <figure class="mt-7">
+        <img
+          src="images/esquema-nube.svg"
+          alt="Esquema: una máquina y una tablet del taller se conectan por Internet a servidores donde se guardan y consultan los datos."
+          class="w-full"
+        >
+        <figcaption class="mt-3 text-sm text-slate-500">
+          La máquina y el personal envían y consultan información a través de Internet.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="modelos" class="mt-12">
+      <div class="flex items-center gap-4">
+        <span class="grid h-11 w-11 shrink-0 place-items-center bg-amber-100 font-black text-amber-800">02</span>
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-amber-700">Tres formas de usar servicios cloud</p>
+          <h2 class="mt-1 text-2xl font-black sm:text-3xl">IaaS, PaaS y SaaS</h2>
+        </div>
+      </div>
+      <div class="mt-6 grid gap-4 md:grid-cols-3">
+        <article class="border-t-4 border-slate-700 bg-white p-6 shadow-sm">
+          <p class="text-sm font-extrabold uppercase tracking-widest text-slate-500">Infraestructura como servicio</p>
+          <h3 class="mt-2 text-3xl font-black">IaaS</h3>
+          <p class="mt-4 leading-relaxed text-slate-600">
+            Alquilas recursos informáticos, como un servidor virtual, y tú te ocupas de instalar y mantener el sistema y los programas.
+          </p>
+          <p class="mt-4 border-l-2 border-amber-500 pl-3 text-sm leading-relaxed">
+            <strong>Ejemplo TXIRBIL:</strong> alquilar un servidor para guardar datos de sensores; el taller tendría que configurarlo y mantenerlo.
+          </p>
+        </article>
+        <article class="border-t-4 border-amber-500 bg-white p-6 shadow-sm">
+          <p class="text-sm font-extrabold uppercase tracking-widest text-slate-500">Plataforma como servicio</p>
+          <h3 class="mt-2 text-3xl font-black">PaaS</h3>
+          <p class="mt-4 leading-relaxed text-slate-600">
+            El proveedor prepara la plataforma para que publiques tu aplicación sin tener que administrar el servidor.
+          </p>
+          <p class="mt-4 border-l-2 border-amber-500 pl-3 text-sm leading-relaxed">
+            <strong>Ejemplo TXIRBIL:</strong> GitHub Pages publica esta web; nosotros ponemos los archivos y el proveedor gestiona el alojamiento.
+          </p>
+        </article>
+        <article class="border-t-4 border-emerald-700 bg-white p-6 shadow-sm">
+          <p class="text-sm font-extrabold uppercase tracking-widest text-slate-500">Software como servicio</p>
+          <h3 class="mt-2 text-3xl font-black">SaaS</h3>
+          <p class="mt-4 leading-relaxed text-slate-600">
+            Usas un programa ya preparado desde Internet, normalmente con el navegador, sin instalar ni mantener sus servidores.
+          </p>
+          <p class="mt-4 border-l-2 border-amber-500 pl-3 text-sm leading-relaxed">
+            <strong>Ejemplo TXIRBIL:</strong> crear partes de trabajo con Google Forms y revisar las respuestas en Google Sheets.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicios" class="mt-12">
+      <div class="flex items-center gap-4">
+        <span class="grid h-11 w-11 shrink-0 place-items-center bg-amber-100 font-black text-amber-800">03</span>
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-amber-700">Herramientas de este proyecto</p>
+          <h2 class="mt-1 text-2xl font-black sm:text-3xl">Servicios que usamos</h2>
+        </div>
+      </div>
+      <p class="mt-4 max-w-4xl leading-relaxed text-slate-600">
+        El coste depende del tipo de cuenta, el plan y el uso. «Gratis» no siempre significa sin límites.
+        Si un servicio fallara, estas serían las consecuencias para el proyecto:
+      </p>
+      <div class="mt-6 overflow-x-auto bg-white shadow-sm">
+        <table class="w-full min-w-[900px] border-collapse text-left text-sm">
+          <caption class="sr-only">Uso, modelo cloud, coste y consecuencia de una interrupción de cada servicio</caption>
+          <thead class="bg-[#111b24] text-white">
+            <tr>
+              <th scope="col" class="px-4 py-4 font-bold">Servicio</th>
+              <th scope="col" class="px-4 py-4 font-bold">¿Para qué lo usamos?</th>
+              <th scope="col" class="px-4 py-4 font-bold">Modelo</th>
+              <th scope="col" class="px-4 py-4 font-bold">¿Gratis o de pago?</th>
+              <th scope="col" class="px-4 py-4 font-bold">¿Y si deja de funcionar?</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr class="align-top">
+              <th scope="row" class="px-4 py-4 font-bold">GitHub</th>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Guardar los archivos de la web y conservar su historial de cambios.</td>
+              <td class="px-4 py-4">SaaS</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Tiene un plan gratuito y planes de pago con otras funciones.</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">No podríamos acceder al repositorio online ni compartir cambios; una copia ya descargada seguiría en el ordenador.</td>
+            </tr>
+            <tr class="align-top bg-slate-50">
+              <th scope="row" class="px-4 py-4 font-bold">GitHub Pages</th>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Publicar esta web para que se pueda visitar por Internet.</td>
+              <td class="px-4 py-4">PaaS</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Puede ser gratuito para sitios públicos, sujeto al plan y a sus límites.</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">La web dejaría de estar disponible desde su dirección publicada.</td>
+            </tr>
+            <tr class="align-top">
+              <th scope="row" class="px-4 py-4 font-bold">Codespaces</th>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Abrir un entorno de programación en la nube para trabajar en la web.</td>
+              <td class="px-4 py-4">PaaS</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Incluye una cuota mensual limitada en cuentas personales; el uso adicional puede tener coste o bloquearse.</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">No podríamos abrir ese entorno online; podríamos continuar desde una copia local con otro editor.</td>
+            </tr>
+            <tr class="align-top bg-slate-50">
+              <th scope="row" class="px-4 py-4 font-bold">GitHub Copilot</th>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Recibir ayuda de IA para entender y escribir código durante el proyecto.</td>
+              <td class="px-4 py-4">SaaS</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Hay un plan gratuito con límites y planes de pago.</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Dejaríamos de recibir sugerencias; podríamos seguir editando el código sin Copilot.</td>
+            </tr>
+            <tr class="align-top">
+              <th scope="row" class="px-4 py-4 font-bold">Google Forms</th>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Crear el formulario digital para registrar partes de trabajo.</td>
+              <td class="px-4 py-4">SaaS</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Uso básico gratuito con una cuenta Google; Google Workspace ofrece planes de pago.</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">El personal no podría enviar partes con el formulario mientras el servicio estuviera caído.</td>
+            </tr>
+            <tr class="align-top bg-slate-50">
+              <th scope="row" class="px-4 py-4 font-bold">Google Sheets</th>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Recibir y consultar las respuestas de los partes en una hoja compartida.</td>
+              <td class="px-4 py-4">SaaS</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">Uso básico gratuito con una cuenta Google; Google Workspace ofrece planes de pago.</td>
+              <td class="px-4 py-4 leading-relaxed text-slate-600">No podríamos consultar la hoja ni revisar sus respuestas hasta que volviera el servicio.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-xs text-slate-500">En móvil, desliza la tabla horizontalmente para consultar todas las columnas.</p>
+      <div class="mt-5 border-l-4 border-amber-500 bg-white p-4 text-sm leading-relaxed text-slate-600">
+        <strong class="text-slate-900">Fuentes oficiales para comprobar planes y condiciones:</strong>
+        <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+          <li><a class="underline decoration-amber-500 underline-offset-2 hover:text-amber-700" href="https://github.com/pricing" target="_blank" rel="noopener noreferrer">Planes de GitHub</a></li>
+          <li><a class="underline decoration-amber-500 underline-offset-2 hover:text-amber-700" href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" target="_blank" rel="noopener noreferrer">Facturación de Codespaces</a></li>
+          <li><a class="underline decoration-amber-500 underline-offset-2 hover:text-amber-700" href="https://github.com/features/copilot/plans" target="_blank" rel="noopener noreferrer">Planes de Copilot</a></li>
+          <li><a class="underline decoration-amber-500 underline-offset-2 hover:text-amber-700" href="https://workspace.google.com/pricing.html" target="_blank" rel="noopener noreferrer">Planes de Google Workspace</a></li>
+          <li><a class="underline decoration-amber-500 underline-offset-2 hover:text-amber-700" href="https://workspace.google.com/products/forms/" target="_blank" rel="noopener noreferrer">Google Forms</a></li>
+          <li><a class="underline decoration-amber-500 underline-offset-2 hover:text-amber-700" href="https://workspace.google.com/products/sheets/" target="_blank" rel="noopener noreferrer">Google Sheets</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="balance" class="mt-12 bg-[#111b24] p-6 text-white sm:p-9">
+      <div class="flex items-center gap-4">
+        <span class="grid h-11 w-11 shrink-0 place-items-center bg-amber-400 font-black text-slate-950">04</span>
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-amber-400">Lo bueno y lo que hay que vigilar</p>
+          <h2 class="mt-1 text-2xl font-black sm:text-3xl">La nube para TXIRBIL</h2>
+        </div>
+      </div>
+      <div class="mt-7 grid gap-8 lg:grid-cols-2">
+        <div>
+          <h3 class="text-lg font-extrabold text-emerald-300">Ventajas</h3>
+          <ul class="mt-4 space-y-3">
+            <li class="flex gap-3 border-l-2 border-emerald-400 bg-white/5 p-4">
+              <span class="font-black text-emerald-300">01</span>
+              <span class="leading-relaxed text-slate-200">Consultar partes y datos desde el taller o la oficina, si hay conexión a Internet.</span>
+            </li>
+            <li class="flex gap-3 border-l-2 border-emerald-400 bg-white/5 p-4">
+              <span class="font-black text-emerald-300">02</span>
+              <span class="leading-relaxed text-slate-200">Compartir información entre el personal sin llevar hojas de papel de una mesa a otra.</span>
+            </li>
+            <li class="flex gap-3 border-l-2 border-emerald-400 bg-white/5 p-4">
+              <span class="font-black text-emerald-300">03</span>
+              <span class="leading-relaxed text-slate-200">Empezar con servicios online sin comprar y mantener un servidor propio para cada herramienta.</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-extrabold text-amber-300">Inconvenientes</h3>
+          <ul class="mt-4 space-y-3">
+            <li class="flex gap-3 border-l-2 border-amber-400 bg-white/5 p-4">
+              <span class="font-black text-amber-300">01</span>
+              <span class="leading-relaxed text-slate-200">Si falla Internet, cuesta acceder a los formularios, la web y los datos online.</span>
+            </li>
+            <li class="flex gap-3 border-l-2 border-amber-400 bg-white/5 p-4">
+              <span class="font-black text-amber-300">02</span>
+              <span class="leading-relaxed text-slate-200">Los datos quedan en servicios de otras empresas: hay que cuidar permisos, privacidad y copias de seguridad.</span>
+            </li>
+            <li class="flex gap-3 border-l-2 border-amber-400 bg-white/5 p-4">
+              <span class="font-black text-amber-300">03</span>
+              <span class="leading-relaxed text-slate-200">Los límites y precios pueden cambiar; si un proveedor falla, el taller depende de sus tiempos de recuperación.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="bg-[#111b24] px-5 py-6 text-center text-xs text-slate-400 sm:px-8">
     TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
   </footer>

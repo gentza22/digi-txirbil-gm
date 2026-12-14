@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Cómo se conecta TXIRBIL a la nube</title>
+  <desc id="descripcion">Una máquina y una tablet del taller envían y consultan información en servidores remotos mediante Internet.</desc>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2b35"/>
+      <stop offset="1" stop-color="#101a22"/>
+    </linearGradient>
+    <linearGradient id="nube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#344b57"/>
+      <stop offset="1" stop-color="#233842"/>
+    </linearGradient>
+    <marker id="flecha" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#f3b544"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="430" rx="8" fill="url(#fondo)"/>
+  <path d="M0 330h1100" stroke="#718188" stroke-width="2" opacity=".35"/>
+  <path d="M30 80h1040M30 105h1040" stroke="#718188" stroke-width="2" opacity=".12"/>
+
+  <g font-family="Arial, sans-serif">
+    <text x="54" y="58" fill="#f3b544" font-size="15" font-weight="700" letter-spacing="2">TALLER TXIRBIL</text>
+    <text x="843" y="58" fill="#f3b544" font-size="15" font-weight="700" letter-spacing="2">ACCESO ONLINE</text>
+    <text x="487" y="58" fill="#f3b544" font-size="15" font-weight="700" letter-spacing="2">INTERNET</text>
+  </g>
+
+  <g transform="translate(45 125)">
+    <rect width="235" height="185" rx="8" fill="#263a44" stroke="#73848a" stroke-width="2"/>
+    <path d="M24 37h123v100H24z" fill="#9ca9a6" stroke="#d0d5ce" stroke-width="4"/>
+    <path d="M38 52h94v60H38z" fill="#405a62"/>
+    <path d="m44 99 23-19 18 15 24-29 17 20v26H44z" fill="#91b8b2"/>
+    <path d="M33 140h106v11H33zM50 151v15m71-15v15" stroke="#9ca9a6" stroke-width="7"/>
+    <rect x="164" y="58" width="46" height="70" rx="4" fill="#131e24" stroke="#9ca9a6" stroke-width="3"/>
+    <circle cx="187" cy="73" r="7" fill="#f3b544"/>
+    <path d="M174 91h26m-26 9h26m-26 9h20" stroke="#92a5a7" stroke-width="4"/>
+    <text x="117" y="176" fill="#f3f5ef" font-size="15" font-weight="700" text-anchor="middle">Máquina + datos</text>
+  </g>
+
+  <path d="M298 222h91" fill="none" stroke="#f3b544" stroke-width="4" marker-end="url(#flecha)"/>
+  <path d="M389 245h-91" fill="none" stroke="#f3b544" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#flecha)" opacity=".8"/>
+
+  <g transform="translate(398 118)">
+    <path d="M71 160c-35 0-58-22-58-53 0-28 21-50 49-53 13-36 45-58 84-58 43 0 76 27 86 66 31 1 54 23 54 51 0 28-23 47-55 47z" fill="url(#nube)" stroke="#f3b544" stroke-width="3"/>
+    <text x="151" y="83" fill="#f3f5ef" font-size="22" font-weight="700" text-anchor="middle">SERVIDORES</text>
+    <text x="151" y="108" fill="#bdc9c8" font-size="16" text-anchor="middle">de un proveedor</text>
+    <g transform="translate(88 123)">
+      <rect width="126" height="20" rx="3" fill="#182831" stroke="#738b91" stroke-width="2"/>
+      <rect x="9" y="7" width="8" height="6" rx="2" fill="#7dc297"/>
+      <path d="M28 10h84" stroke="#83979a" stroke-width="3"/>
+      <rect y="25" width="126" height="20" rx="3" fill="#182831" stroke="#738b91" stroke-width="2"/>
+      <rect x="9" y="32" width="8" height="6" rx="2" fill="#f3b544"/>
+      <path d="M28 35h84" stroke="#83979a" stroke-width="3"/>
+    </g>
+  </g>
+
+  <path d="M704 222h90" fill="none" stroke="#f3b544" stroke-width="4" marker-end="url(#flecha)"/>
+  <path d="M794 245h-90" fill="none" stroke="#f3b544" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#flecha)" opacity=".8"/>
+
+  <g transform="translate(815 127)">
+    <rect width="235" height="185" rx="8" fill="#263a44" stroke="#73848a" stroke-width="2"/>
+    <rect x="29" y="34" width="103" height="77" rx="5" fill="#111b24" stroke="#a9b5b1" stroke-width="4"/>
+    <rect x="39" y="44" width="83" height="54" fill="#94b7b2"/>
+    <path d="M23 119h115l-11 12H34z" fill="#a9b5b1"/>
+    <rect x="151" y="55" width="48" height="81" rx="6" fill="#111b24" stroke="#a9b5b1" stroke-width="4"/>
+    <rect x="158" y="64" width="34" height="59" rx="2" fill="#94b7b2"/>
+    <circle cx="175" cy="130" r="2" fill="#f3b544"/>
+    <text x="117" y="164" fill="#f3f5ef" font-size="14" font-weight="700" text-anchor="middle">Personal · tablet · oficina</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#bdc9c8" font-size="14">
+    <text x="342" y="290" text-anchor="middle">Enviar</text>
+    <text x="749" y="290" text-anchor="middle">Consultar</text>
+    <text x="550" y="382" text-anchor="middle">Los equipos están en centros de datos físicos, conectados a Internet.</text>
+  </g>
+</svg>
